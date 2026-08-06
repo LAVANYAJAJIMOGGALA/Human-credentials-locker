@@ -195,6 +195,5 @@ Contributions are welcome! Please read CONTRIBUTING.md for guidelines.
 
 ## Author
 
-[Your Name]
-Final Year Project - [Your University]
-[Year]
+ Name: Jajimoggala lavanya
+Final Year Project - Vignan's Institue of Engineering for Women
